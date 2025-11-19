@@ -1,0 +1,4 @@
+storePassword=ashree1408
+keyPassword=ashree1408
+keyAlias=echoread
+storeFile=C:/Users/Admin/keystores/echoread-upload.jks

@@ -1,0 +1,47 @@
+name: echoread
+description: "Echoread is a sleek mobile app designed to deliver non-fiction book insights in under 10 minutes, featuring a curated library of text and audio summaries, smart recommendations, and gamified progress for busy learners."
+publish_to: "none"
+version: 1.0.0
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  purchases_flutter: ^9.0.0
+  uuid: ^4.0.0
+  file_picker: '>=8.1.2'
+  url_launcher: ^6.0.0
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.1.0
+  shared_preferences: ^2.0.0
+  audioplayers: ^6.0.0
+  provider: ^6.0.0
+  http: ^1.0.0
+  supabase_flutter: '>=1.10.0'
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: 0.14.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - assets/images/
+
+# Launcher icon configuration for Android, iOS, and Web
+flutter_launcher_icons:
+  android: true
+  ios: true
+  web:
+    generate: true
+    image_path: assets/images/Icon_echoread.png
+    background_color: "#FFFFFF"
+    theme_color: "#FFFFFF"
+  image_path: assets/images/Icon_echoread.png
+  remove_alpha_ios: true
+  min_sdk_android: 21
